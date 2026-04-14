@@ -3,7 +3,7 @@ import streamlit as st
 
 st.title("Cloud Sensor Dashboard")
 
-url = "https://cloud-sensor-dashboard.vercel.app/api/sensor"
+url = "https://cloud-sensor-dashboard-dgyh.vercel.app/api/sensor"  # update with your real Vercel URL
 try:
     response = requests.get(url)
     if response.status_code == 200:
